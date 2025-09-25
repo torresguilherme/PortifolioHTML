@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guilherme Torres - Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* --- Nível 1: Configurações Globais e Reset --- */
+        :root {
+            --background-color: #000000;
+            --primary-text-color: #FFFFFF;
+            --secondary-text-color: #d6d8db; /* Um cinza claro para textos de apoio */
+            --container-width: 800px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--background-color);
+            color: var(--primary-text-color);
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+        }
+
+        /* --- Nível 2: Componentes e Layout Principal --- */
+        .connect-wallet-btn {
+            position: absolute;
+            top: 2rem;
+            right: 2rem;
+            background-color: #1a1a1a;
+            color: var(--primary-text-color);
+            border: 1px solid #333;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .connect-wallet-btn:hover {
+            background-color: #2a2a2a;
+        }
+        
+        .container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 6rem 2rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin-bottom: 1.5rem;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+
+        header .subtitle {
+            font-size: 1rem;
+            color: var(--secondary-text-color);
+        }
+
+        header .eth-address {
+            font-size: 0.9rem;
+            color: var(--secondary-text-color);
+            margin-top: 0.25rem;
+        }
+
+        section {
+            margin-bottom: 4rem;
+        }
+
+        section h2 {
+            font-size: 1.2rem;
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text {
+            color: var(--secondary-text-color);
+            max-width: 800px; /* Limita a largura do parágrafo */
+        }
+
+        /* --- Nível 3: Layout da Experiência de Trabalho --- */
+        .job-entry {
+            display: grid;
+            grid-template-columns: 150px 1fr; /* Coluna da data fixa, e o resto flexível */
+            gap: 2rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .job-date {
+            color: var(--secondary-text-color);
+            font-size: 0.9rem;
+        }
+
+        .job-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--primary-text-color);
+            text-decoration: none;
+        }
+
+        .job-title:hover {
+            text-decoration: underline;
+        }
+        
+        .job-description, .job-short-desc {
+            color: var(--secondary-text-color);
+            margin-bottom: 0.75rem;
+        }
+        
+        .job-tech-stack {
+            color: var(--secondary-text-color);
+            font-size: 0.9rem;
+        }
+        
+        /* --- Nível 4: Responsividade para Telas Menores --- */
+        @media (max-width: 768px) {
+            .container {
+                padding: 4rem 1rem;
+            }
+            
+            .connect-wallet-btn {
+                position: static;
+                display: block;
+                width: calc(100% - 2rem);
+                margin: 0 auto 2rem auto;
+                text-align: center;
+            }
+
+            .job-entry {
+                grid-template-columns: 1fr; /* Uma coluna só */
+                gap: 0.5rem; /* Espaçamento menor */
+            }
+
+            .job-date {
+                margin-bottom: 0.5rem;
+            }
+            
+            header h1 {
+                font-size: 1.8rem;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <button class="connect-wallet-btn">Connect Wallet</button>
+
+    <main class="container">
+        
+        <header>
+            <img src="images/minha foto.png" alt="Foto de Maxime Bonhomme" class="avatar">
+            <h1>Guilherme Torres</h1>
+            <p class="subtitle">Desenvolvedor</p>
+    
+        </header>
+
+        <section id="about">
+            <h2>Sobre mim</h2>
+            <p class="about-text">
+                Olá! Sou um entusiasta da tecnologia apaixonado por automação e infraestrutura. Minha especialidade é simplificar processos complexos, criando fluxos de trabalho inteligentes com ferramentas como n8n, além de integrar sistemas e APIs para entregar soluções que funcionam de forma fluida e eficiente.
+
+                Nos bastidores, atuo como arquiteto de soluções em nuvem, com experiência prática na gestão de VPS, máquinas virtuais e no uso de tecnologias como Docker, Linux e monitoramento com Grafana/Prometheus. Tenho afinidade em projetar e manter ambientes de alta disponibilidade, garantindo segurança, estabilidade e escalabilidade para cada projeto.
+            </p>
+        </section>
+
+        <section id="work-experience">
+            <h2>Ultimos projetos</h2>
+
+            <div class="job-entry">
+                <div class="job-date">
+                    <p>2025</p>
+                </div>
+                <div class="job-details">
+                    <h3><a href="https://github.com/torresguilherme/Agente-Personal-Nutri" class="job-title">Agente de IA Autônomo com Memória Persistente e Ferramentas para Atendimento ao Cliente</a></h3>
+                    <p class="job-description">
+                        Este projeto implementa um agente de IA conversacional avançado, construído na plataforma n8n, capaz de realizar um atendimento ao cliente contextual e proativo. A solução supera as limitações de chatbots tradicionais ao incorporar memória de longo prazo e a capacidade de interagir com sistemas externos.
+                    </p>
+                    <p class="job-tech-stack">N8N • Redis • Evolutuion API • Google sheets</p>
+                </div>
+            </div>
+
+            <div class="job-entry">
+                <div class="job-date">
+                    <p>2025</p>
+                </div>
+                <div class="job-details">
+                    <h3><a href="https://github.com/torresguilherme/Redator-de-Emails" class="job-title">Redator de Emails </a></h3>
+                    <p class="job-description">
+                        Este projeto implementa um assistente de e-mail automatizado com n8n e OpenAI. O sistema monitora uma caixa de entrada do Gmail, utiliza um primeiro modelo de IA para classificar e-mails (identificando se são de clientes) e, para os casos positivos, aciona um segundo modelo de IA (GPT-4.1-mini) para gerar uma resposta completa e contextual. A automação finaliza salvando a sugestão de resposta como um rascunho no Gmail, garantindo o controle do usuário antes do envio e otimizando drasticamente a produtividade.
+
+
+                    </p>
+                    <p class="job-tech-stack">N8N • Gmail • OpenAI </p>
+                </div>
+            </div>
+
+            <div class="job-entry">
+                <div class="job-date">
+                    <p>2025</p>
+                </div>
+                <div class="job-details">
+                    <h3><a href="https://github.com/torresguilherme/Captador-de-Leads" class="job-title">Captador de Leads  </a></h3>
+                    <p class="job-description">
+                        Desenvolvi um workflow de automação ponta a ponta utilizando n8n para otimizar o processo de qualificação de leads. A solução captura dados de formulários, os enriquece em tempo real através de uma integração via API com a Apify e, por fim, organiza e armazena as informações consolidadas em uma planilha do Google Sheets. O projeto eliminou a necessidade de pesquisa manual, entregando perfis de leads completos e prontos para a abordagem da equipe de vendas.
+                    </p>
+                    <p class="job-tech-stack">N8N • Apify • API REST</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
